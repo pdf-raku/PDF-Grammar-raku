@@ -24,8 +24,7 @@ sub op-ast(Capture $op) {
     return $operator => @objects;
  }
 
-multi sub val(Pair:D $_) { .value }
-multi sub val($_) { $_ }
+sub val(Any:D $_) { .is(Pair) ?? .value !! $_ }
 
 multi sub block-ast(Capture $/ where $<opBeginImage>) {
     my Hash $dict = $<imageDict>.ast;

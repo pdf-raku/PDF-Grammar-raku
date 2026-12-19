@@ -93,7 +93,6 @@ for (
     for :normal(/^<PDF::Grammar::Content::op>$/), :fast(/^<PDF::Grammar::Content::Fast::op>$/) -> \re {
         ok .value ~~ re.value, re.key ~ " op " ~ .key
             or do {
-                diag "failed op: " ~ .value;
                 if (.value ~~ /^(.*?)(<PDF::Grammar::Content::op>)(.*?)$/) {
 
                     my $p = $0 && $0.join(',');
@@ -140,7 +139,6 @@ for (
         todo('NYI') if .key.contains('NYI');
         ok .value ~~ re.value, re.key ~ " block " ~ .key
             or do {
-                diag "failed block: " ~ .value;
                 if (.value ~~ /^(.*?)(<PDF::Grammar::Content::block>)(.*?)$/) {
 
                     my $p = $0 && $0.join(',');
