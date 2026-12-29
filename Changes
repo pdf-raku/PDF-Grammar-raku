@@ -1,5 +1,8 @@
 {{$NEXT}}
 
+0.3.7  2026-12-30T10:49:58+13:00
+  - Minor tweak to COS Actions for Raku++ compatibility
+
 0.3.6  2024-10-29T07:40:04+13:00
   - Further restore pre v0.3.3. inline image handling
 
