@@ -132,5 +132,5 @@ class PDF::Grammar::COS::Actions
     }
 
     method object-stream-indice($/) { make [ self!val($<obj-num>.ast), self!val($<byte-offset>.ast) ] }
-    method object-stream-index($/)  { make $<object-stream-indice>».ast.List }
+    method object-stream-index($/)  { make $<object-stream-indice>».ast.Array }
 }
